@@ -19,13 +19,13 @@ redirect_from:
 
 <h1>&#128075; About Me</h1>
 
-I am a Ph.D. student at the Southern University of Science and Technology (SUSTech), supervised by <a class="external-link" href="https://scholar.google.com/citations?user=r9ezy2gAAAAJ&hl=en">Zhenkun Wang</a> and <a class="external-link" href="https://xi-l.github.io/">Xi Lin</a>. My research focuses on **AI for Optimization**, specifically **Learning to Optimize**, also known as **Neural Combinatorial Optimization**. This paradigm leverages neural networks to solve complex combinatorial optimization problems (COPs) such as routing, scheduling, and assignment. By learning policies from data rather than relying on manual design, we aim to develop fast solvers that generalize across problem scales, distributions, and diverse problems. It is a highly active and fascinating field at the intersection of AI and Operations Research, presenting both great potential and exciting challenges.
+I am a Ph.D. student in the School of Automation and Intelligent Manufacturing at the Southern University of Science and Technology (SUSTech), supervised by <a class="external-link" href="https://scholar.google.com/citations?user=r9ezy2gAAAAJ&hl=en">Zhenkun Wang</a> and <a class="external-link" href="https://xi-l.github.io/">Xi Lin</a>. My research focuses on **AI for Optimization**, particularly the design and application of **Neural Combinatorial Optimization** methods.
 
 <!-- **Neural Combinatorial Optimization (NCO)** studies how neural networks can learn to solve combinatorial optimization problems (COPs) such as routing, scheduling, and assignment. Instead of designing every search rule by hand, NCO learns policies from data and interaction, aiming to produce fast solvers that can generalize across problem scales, distributions, and complex problems with diverse constraints. It is a hot topic for both AI and Operations Research, quite interesting yet challenging.-->
 
-My research focuses on deep reinforcement learning for vehicle routing problems (VRPs), with an emphasis on **out-of-distribution zero-shot generalization** and **domain foundation model construction**. My recent first/co-first-author work includes the following: **(1) ICAM**, an instance-conditioned adaptation model for generalization to **thousand-scale** VRP instances; **(2) L2R**, a learning-based search space reduction framework scalable to **10-million-node** instances; **(3) URS**, a powerful domain foundation model capable of solving **100+** VRP variants; and **(4) SPACE**, a generalist neural solver that unifies symmetric and asymmetric routing problems through coordinate-independent representations.
+I develop **reinforcement learning-based, end-to-end neural solvers** for a broad range of **combinatorial optimization problems**, including vehicle routing problems commonly encountered in **smart logistics and intelligent transportation**. My research emphasizes **zero-shot generalization across problem scales and problem variants**. My recent work explores large-scale generalization (**ICAM**, **L2R**), generalist routing models (**URS**, **SPACE**), and architectures that improve constraint awareness and computational efficiency (**CARM**, **MiLoop**).
 
-As of September 2026, I have **9 accepted papers**, including **5 first/co-first-author papers**. My work has appeared in venues including **NeurIPS**, **ICML**, **KDD**, and **IEEE T-ITS**.
+As of December 2026, I have **10 accepted papers**. My work has been accepted at venues including **AAAI**, **NeurIPS**, **ICML**, **KDD**, and **IEEE T-ITS**.
 <!-- For more details, please see my <a class="external-link" href="cv/zhoucl_CV_English.pdf">English CV</a> and <a class="external-link" href="cv/zhoucl_CV_Chinese.pdf">Chinese CV</a>. -->
 
 
@@ -40,9 +40,10 @@ As of September 2026, I have **9 accepted papers**, including **5 first/co-first
 <span class='anchor' id='news'></span>
 
 <h1>&#128293; News</h1>
-- 🎉 *09/2026*: SPACE was accepted to NeurIPS 2026.
-- 🎉 *05/2026*: L2R appeared at the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD).
-- 🎉 *05/2026*: URS appeared at the 43rd International Conference on Machine Learning (ICML).
+- 🎉 *12/2026*: CARM was accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027).
+- 🎉 *09/2026*: SPACE was accepted to 40th Conference on Neural Information Processing Systems (NeurIPS 2026).
+- 🎉 *05/2026*: L2R appeared at the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026).
+- 🎉 *05/2026*: URS appeared at the 43rd International Conference on Machine Learning (ICML 2026).
 - 🎉 *03/2026*: ICAM appeared in IEEE Transactions on Intelligent Transportation Systems (T-ITS).
 <!-- - *2025*: 🚀 Started leading EasyCO, a learning-driven platform for combinatorial optimization. -->
 - 🎓 *09/2022*: Began Ph.D. study at Southern University of Science and Technology.
@@ -114,10 +115,29 @@ As of September 2026, I have **9 accepted papers**, including **5 first/co-first
     <p><span class="venue-badge">NeurIPS 2026</span></p>
     <p class="badge-row">
       <a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.24484">&#128196; Paper</a>
+      <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/SPACE">&#128187; Code</a>
     </p>
     <ul>
       <li>Combined <strong>bidirectional Fréchet representations</strong> and <strong>weight-decomposed adaptive decoding</strong> for zero-shot generalization.</li>
       <li>Achieved coordinate-independent unified feature encoding, improving asymmetric routing while remaining competitive on symmetric problems.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="highlight-paper-card">
+  <div class="highlight-paper-image">
+    <img src="images/papers/CARM.png" alt="CARM framework overview">
+  </div>
+  <div class="highlight-paper-body">
+    <h3>CARM: Constraint-Aware Residual Modulation for Neural Routing Solvers</h3>
+    <p><span class="venue-badge">AAAI 2027</span></p>
+    <p class="badge-row">
+      <a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.10122">&#128196; Paper</a>
+      <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/CARM">&#128187; Code</a>
+    </p>
+    <ul>
+      <li>Combined <strong>future-guided embeddings</strong> over a global observation space with <strong>constraint-aware residual modulation</strong> to improve state embeddings in neural routing solvers.</li>
+      <li>Validated across <strong>two single-task and five multi-task solvers</strong>, improving solution quality and generalization to <strong>larger instances and unseen VRP variants</strong>.</li>
     </ul>
   </div>
 </div>
@@ -131,6 +151,7 @@ As of September 2026, I have **9 accepted papers**, including **5 first/co-first
     <p><span class="venue-badge">arXiv 2026</span></p>
     <p class="badge-row">
       <a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.01685">&#128196; Paper</a>
+      <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/MiLoop">&#128187; Code</a>
     </p>
     <ul>
       <li>Selective memory propagation reuses and updates node representations across RL construction steps, enabling a shallow policy without external solution labels.</li>
@@ -161,19 +182,13 @@ In Development | Lead
 <li class="publication-item" markdown="1">
 **Changliang Zhou**\*, <u>Yuanyao Chen</u>\*, Rongsheng Chen, Zhiyun Lin, Zhenkun Wang<sup>&dagger;</sup>. MiLoop: Selective Memory Propagation for Neural Combinatorial Optimization. *arXiv preprint arXiv:2610.01685*, 2026.
 
-<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.01685">&#128196; Paper</a></p>
-</li>
-
-<li class="publication-item" markdown="1">
-<u>Canhong Yu</u>, **Changliang Zhou**, Rongsheng Chen, Zhenkun Wang<sup>&dagger;</sup>, Yu Zhou. Rethinking Constraint Awareness for Efficient State Embedding of Neural Routing Solver. *arXiv preprint arXiv:2605.10122*, 2026.
-
-<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.10122">&#128196; Paper</a></p>
+<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.01685">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/MiLoop">&#128187; Code</a></p>
 </li>
 
 <li class="publication-item" markdown="1">
 Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;</sup>, Xinyan Liang, Zhichao Lu, Jianyong Sun, Yuhua Qian, Qingfu Zhang. Survey on Neural Routing Solvers. *arXiv preprint arXiv:2602.21761*, 2026.
 
-<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2602.21761">&#128196; Paper</a></p>
+<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2602.21761">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/NRS_Survey">&#128187; Code</a></p>
 </li>
 </ol>
 
@@ -181,9 +196,15 @@ Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;
 
 <ol class="publication-list">
 <li class="publication-item" markdown="1">
-<span class="venue-badge">NeurIPS 2026</span> <u>Rongsheng Chen</u>\*, **Changliang Zhou**\*, Canhong Yu, Yuanyao Chen, Yu Zhou, Zhuo Chen, Zhenkun Wang<sup>&dagger;</sup>. SPACE: Unifying Symmetric and Asymmetric Routing Problems for Generalist Neural Solver. *Advances in Neural Information Processing Systems* (**NeurIPS**), 2026.
+<span class="venue-badge">AAAI 2027</span> Yu Zhou, <u>Canhong Yu</u>, **Changliang Zhou**<sup>&dagger;</sup>, Rongsheng Chen, Zhenkun Wang. Rethinking Constraint Awareness for Efficient State Embedding of Neural Routing Solver. *41st AAAI Conference on Artificial Intelligence* (**AAAI**), 2027.
 
-<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.24484">&#128196; Paper</a></p>
+<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.10122">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/CARM">&#128187; Code</a></p>
+</li>
+
+<li class="publication-item" markdown="1">
+<span class="venue-badge">NeurIPS 2026</span> <u>Rongsheng Chen</u>\*, **Changliang Zhou**\*, Canhong Yu, Yuanyao Chen, Yu Zhou, Zhuo Chen, Zhenkun Wang<sup>&dagger;</sup>. SPACE: Unifying Symmetric and Asymmetric Routing Problems for Generalist Neural Solver. *40th Conference on Neural Information Processing Systems* (**NeurIPS**), 2026.
+
+<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.24484">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/SPACE">&#128187; Code</a></p>
 </li>
 
 <li class="publication-item" markdown="1">
@@ -199,13 +220,13 @@ Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;
 </li>
 
 <li class="publication-item" markdown="1">
-<span class="venue-badge">NeurIPS 2024</span> Zhi Zheng, **Changliang Zhou**, Xialiang Tong, Mingxuan Yuan, Zhenkun Wang<sup>&dagger;</sup>. UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems. *Advances in Neural Information Processing Systems* (**NeurIPS**), 2024.
+<span class="venue-badge">NeurIPS 2024</span> Zhi Zheng, **Changliang Zhou**, Xialiang Tong, Mingxuan Yuan, Zhenkun Wang<sup>&dagger;</sup>. UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems. *38th Conference on Neural Information Processing Systems* (**NeurIPS**), 2024.
 
 <p class="badge-row"><a class="readme-badge paper-badge" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/0b8e4c8468273ee3bafb288229c0acbc-Paper-Conference.pdf">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/UDC-Large-scale-CO-master">&#128187; Code</a></p>
 </li>
 
 <li class="publication-item" markdown="1">
-<span class="venue-badge">AAAI 2024</span> Yubin Xiao, Di Wang, Boyang Li, Mingzhao Wang, Xuan Wu, **Changliang Zhou**, You Zhou<sup>&dagger;</sup>. Distilling Autoregressive Models to Obtain High-Performance Non-autoregressive Solvers for Vehicle Routing Problems with Faster Inference Speed. *Proceedings of the AAAI Conference on Artificial Intelligence* (**AAAI**), 2024.
+<span class="venue-badge">AAAI 2024</span> Yubin Xiao, Di Wang, Boyang Li, Mingzhao Wang, Xuan Wu, **Changliang Zhou**, You Zhou<sup>&dagger;</sup>. Distilling Autoregressive Models to Obtain High-Performance Non-autoregressive Solvers for Vehicle Routing Problems with Faster Inference Speed. *38th AAAI Conference on Artificial Intelligence* (**AAAI**), 2024.
 
 <p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2312.12469">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/xybFight/GNARKD">&#128187; Code</a></p>
 </li>
@@ -241,7 +262,7 @@ Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;
 
 \* Equal contribution. <sup>&dagger;</sup> Corresponding author. <u>xxxx</u> names indicate co-mentored students.
 
-<span>(Last updated October 2026.)</span>
+<span>(Last updated December 2026.)</span>
 
 <span class='anchor' id='open-source'></span>
 
@@ -274,7 +295,7 @@ Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;
 
 <h1>&#127942; Service and Honors</h1>
 
-- **Reviewer**: ICLR 2026, 2027; NeurIPS 2026 (**Top Reviewer** ); IEEE T-ITS; TMLR; IEEE TNNLS.
+- **Reviewer**: ICLR 2026/2027; NeurIPS 2026 (**Top Reviewer** ); ICML 2027; IEEE TITS; TMLR; IEEE TNNLS.
 - **University Honor**: Outstanding Postgraduate Student, Southern University of Science and Technology, 2022-2023.
 
 <span class='anchor' id='teaching'></span>
