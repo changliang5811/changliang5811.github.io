@@ -25,7 +25,7 @@ I am a Ph.D. student in the School of Automation and Intelligent Manufacturing a
 
 I develop **reinforcement learning-based, end-to-end neural solvers** for a broad range of **combinatorial optimization problems**, including vehicle routing problems commonly encountered in **smart logistics and intelligent transportation**. My research emphasizes **zero-shot generalization across problem scales and problem variants**. My recent work explores large-scale generalization (**ICAM**, **L2R**), generalist routing models (**URS**, **SPACE**), and architectures that improve constraint awareness and computational efficiency (**CARM**, **MiLoop**).
 
-As of December 2026, I have **10 accepted papers**. My work has been accepted at venues including **AAAI**, **NeurIPS**, **ICML**, **KDD**, and **IEEE T-ITS**.
+As of December 2026, I have **12 accepted papers**. My work has been accepted at venues including **ICLR**, **AAAI**, **NeurIPS**, **ICML**, **KDD**, and **IEEE T-ITS**.
 <!-- For more details, please see my <a class="external-link" href="cv/zhoucl_CV_English.pdf">English CV</a> and <a class="external-link" href="cv/zhoucl_CV_Chinese.pdf">Chinese CV</a>. -->
 
 
@@ -40,6 +40,7 @@ As of December 2026, I have **10 accepted papers**. My work has been accepted at
 <span class='anchor' id='news'></span>
 
 <h1>&#128293; News</h1>
+- 🎉 *12/2026*: MiLoop and MECo were accepted to the 15th International Conference on Learning Representations (ICLR 2027).
 - 🎉 *12/2026*: CARM was accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027).
 - 🎉 *09/2026*: SPACE was accepted to 40th Conference on Neural Information Processing Systems (NeurIPS 2026).
 - 🎉 *05/2026*: L2R appeared at the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026).
@@ -148,7 +149,7 @@ As of December 2026, I have **10 accepted papers**. My work has been accepted at
   </div>
   <div class="highlight-paper-body">
     <h3>MiLoop: Selective Memory Propagation for Neural Combinatorial Optimization</h3>
-    <p><span class="venue-badge">arXiv 2026</span></p>
+    <p><span class="venue-badge">ICLR 2027</span></p>
     <p class="badge-row">
       <a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.01685">&#128196; Paper</a>
       <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/MiLoop">&#128187; Code</a>
@@ -174,18 +175,6 @@ In Development | Lead
 
 <ol class="publication-list">
 <li class="publication-item" markdown="1">
-<u>Zhuoliang Xie</u>, **Changliang Zhou**, Genghui Li, Zhenkun Wang<sup>&dagger;</sup>. Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs. *arXiv preprint arXiv:2610.03316*, 2026.
-
-<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.03316">&#128196; Paper</a></p>
-</li>
-
-<li class="publication-item" markdown="1">
-**Changliang Zhou**\*, <u>Yuanyao Chen</u>\*, Rongsheng Chen, Zhiyun Lin, Zhenkun Wang<sup>&dagger;</sup>. MiLoop: Selective Memory Propagation for Neural Combinatorial Optimization. *arXiv preprint arXiv:2610.01685*, 2026.
-
-<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.01685">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/MiLoop">&#128187; Code</a></p>
-</li>
-
-<li class="publication-item" markdown="1">
 Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;</sup>, Xinyan Liang, Zhichao Lu, Jianyong Sun, Yuhua Qian, Qingfu Zhang. Survey on Neural Routing Solvers. *arXiv preprint arXiv:2602.21761*, 2026.
 
 <p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2602.21761">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/NRS_Survey">&#128187; Code</a></p>
@@ -196,19 +185,31 @@ Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;
 
 <ol class="publication-list">
 <li class="publication-item" markdown="1">
-<span class="venue-badge">AAAI 2027</span> Yu Zhou, <u>Canhong Yu</u>, **Changliang Zhou**<sup>&dagger;</sup>, Rongsheng Chen, Zhenkun Wang. Rethinking Constraint Awareness for Efficient State Embedding of Neural Routing Solver. *41st AAAI Conference on Artificial Intelligence* (**AAAI**), 2027.
+<span class="venue-badge">ICLR 2027</span> **Changliang Zhou**\*, Yuanyao Chen\*, Rongsheng Chen, Zhiyun Lin, Zhenkun Wang<sup>&dagger;</sup>. MiLoop: Selective Memory Propagation for Neural Combinatorial Optimization. *15th International Conference on Learning Representations* (**ICLR**), 2027.
+
+<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.01685">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/MiLoop">&#128187; Code</a></p>
+</li>
+
+<li class="publication-item" markdown="1">
+<span class="venue-badge">ICLR 2027</span> Zhuoliang Xie, **Changliang Zhou**, Genghui Li, Zhenkun Wang<sup>&dagger;</sup>. Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs. *15th International Conference on Learning Representations* (**ICLR**), 2027.
+
+<p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2610.03316">&#128196; Paper</a></p>
+</li>
+
+<li class="publication-item" markdown="1">
+<span class="venue-badge">AAAI 2027</span> Yu Zhou, Canhong Yu, **Changliang Zhou**<sup>&dagger;</sup>, Rongsheng Chen, Zhenkun Wang. Rethinking Constraint Awareness for Efficient State Embedding of Neural Routing Solver. *41st AAAI Conference on Artificial Intelligence* (**AAAI**), 2027.
 
 <p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.10122">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/CARM">&#128187; Code</a></p>
 </li>
 
 <li class="publication-item" markdown="1">
-<span class="venue-badge">NeurIPS 2026</span> <u>Rongsheng Chen</u>\*, **Changliang Zhou**\*, Canhong Yu, Yuanyao Chen, Yu Zhou, Zhuo Chen, Zhenkun Wang<sup>&dagger;</sup>. SPACE: Unifying Symmetric and Asymmetric Routing Problems for Generalist Neural Solver. *40th Conference on Neural Information Processing Systems* (**NeurIPS**), 2026.
+<span class="venue-badge">NeurIPS 2026</span> Rongsheng Chen\*, **Changliang Zhou**\*, Canhong Yu, Yuanyao Chen, Yu Zhou, Zhuo Chen, Zhenkun Wang<sup>&dagger;</sup>. SPACE: Unifying Symmetric and Asymmetric Routing Problems for Generalist Neural Solver. *40th Conference on Neural Information Processing Systems* (**NeurIPS**), 2026.
 
 <p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2605.24484">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/SPACE">&#128187; Code</a></p>
 </li>
 
 <li class="publication-item" markdown="1">
-<span class="venue-badge">ICML 2026</span> **Changliang Zhou**, <u>Canhong Yu </u>, Shunyu Yao, Xi Lin, Zhenkun Wang<sup>&dagger;</sup>, Yu Zhou, Qingfu Zhang. URS: A Unified Neural Routing Solver for Cross-Problem Zero-Shot Generalization. *43rd International Conference on Machine Learning* (**ICML**), 2026.
+<span class="venue-badge">ICML 2026</span> **Changliang Zhou**, Canhong Yu, Shunyu Yao, Xi Lin, Zhenkun Wang<sup>&dagger;</sup>, Yu Zhou, Qingfu Zhang. URS: A Unified Neural Routing Solver for Cross-Problem Zero-Shot Generalization. *43rd International Conference on Machine Learning* (**ICML**), 2026.
 
 <p class="badge-row"><a class="readme-badge paper-badge" href="https://arxiv.org/pdf/2509.23413">&#128196; Paper</a> <a class="readme-badge code-badge" href="https://github.com/CIAM-Group/URS">&#128187; Code</a></p>
 </li>
@@ -260,7 +261,7 @@ Yunpeng Ba, Xi Lin, **Changliang Zhou**, Ruihao Zheng, Zhenkun Wang<sup>&dagger;
 </li>
 </ol>
 
-\* Equal contribution. <sup>&dagger;</sup> Corresponding author. <u>xxxx</u> names indicate co-mentored students.
+\* Equal contribution. <sup>&dagger;</sup> Corresponding author.
 
 <span>(Last updated December 2026.)</span>
 
